@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Downloads/creative-embedded-system-esp32"
+		},
+		{
+			"name": "TTGO-Display-Test",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "creative-embedded-system-esp32"
+	}
+}
